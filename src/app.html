@@ -4,9 +4,16 @@
 		<meta charset="utf-8" />
 		<link rel="icon" href="%sveltekit.assets%/favicon.svg" type="image/svg+xml" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<meta name="theme-color" content="#09090b" />
+		<meta name="theme-color" content="#eaeae8" />
 		<meta name="description" content="URL Clipboard - 通过 URL 分享文本，无需服务器存储" />
-		<meta name="keywords" content="clipboard, share, url, text, paste, 剪贴板, 分享" />
+		<meta name="referrer" content="no-referrer" />
+    <script>
+      try {
+        const theme = localStorage.getItem('short_theme')
+        document.documentElement.dataset.theme = theme === 'dark' || theme === 'light' ? theme : matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'
+      } catch {}
+    </script>
+    <meta name="keywords" content="clipboard, share, url, text, paste, 剪贴板, 分享" />
 		<meta name="author" content="Dogxi" />
 		<meta property="og:title" content="Short - URL Clipboard" />
 		<meta property="og:description" content="通过 URL 分享文本，无需服务器存储" />
